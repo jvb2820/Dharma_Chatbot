@@ -1,0 +1,599 @@
+{
+  "store": "Dharma Nutrition Clinic",
+  "lastUpdated": "2026-04-21",
+  "products": [
+    {
+      "id": "collagen-peptides",
+      "name": "Hydrolyzed Collagen Peptides Powder",
+      "slug": "grass-fed-hydrolyzed-collagen-peptides",
+      "price": 39.90,
+      "originalPrice": null,
+      "description": "Essential grass-fed bovine collagen peptides powder for skin, hair, nails, tendons, and joints. Unflavored, easily mixes in any beverage.",
+      "uses": "Skin elasticity and hydration, joint support, bone health, hair and nail strength",
+      "benefits": [
+        "Improves skin health and elasticity",
+        "Supports joint comfort and mobility",
+        "Strengthens bones and bone density",
+        "Promotes healthier hair and nails"
+      ],
+      "keyIngredients": ["Bovine Hide Collagen Peptides"],
+      "howToUse": "Mix one scoop with 8-10 oz of water or beverage daily.",
+      "warnings": "Keep out of reach of children. Store in a cool, dry place.",
+      "details": {
+        "amount": "280g (0.62 lb)",
+        "servings": "About 30 servings",
+        "origin": "USA",
+        "flavor": "Unflavored",
+        "freeFrom": ["Gluten-free", "Lactose-free", "Corn-free", "Sugar-free"]
+      },
+      "reviews": 96
+    },
+    {
+      "id": "mct-fat-burner",
+      "name": "MCT Fat Burner with L-Carnitine & Appetite Control",
+      "slug": "fat-burner-with-mct",
+      "price": 33.90,
+      "originalPrice": 49.90,
+      "description": "Advanced fat burning formula combining MCT oil, L-Carnitine, and chromium to boost metabolism, reduce cravings, and support healthy weight loss.",
+      "uses": "Weight management, fat burning, appetite control, metabolism boost, energy enhancement",
+      "benefits": [
+        "Boosts fat burning and thermogenesis",
+        "Enhances energy and metabolism",
+        "Supports appetite control",
+        "Promotes healthy liver function",
+        "Reduces hunger between meals"
+      ],
+      "keyIngredients": ["Vitamin C", "Vitamin B6", "Choline", "Chromium", "MCT Oil", "L-Carnitine", "Garcinia Cambogia", "Gymnema Sylvestre", "Turmeric"],
+      "howToUse": "Take 4 capsules daily - 2 with water before breakfast + 2 before dinner. Best results with balanced diet and exercise.",
+      "warnings": "Do not exceed recommended dose. Not suitable for pregnant/nursing women or under 18. Consult physician if diabetic.",
+      "details": {
+        "amount": "90 capsules",
+        "servings": "22 servings",
+        "origin": "USA"
+      },
+      "reviews": 55
+    },
+    {
+      "id": "bloat-away-probiotic",
+      "name": "Bloat Away Probiotic 40 Billion CFU with Prebiotics",
+      "slug": "probiotic-40-billion-with-prebiotics",
+      "price": 24.90,
+      "originalPrice": 33.90,
+      "description": "High-potency probiotic blend with 40 billion CFU and MAKTREK Bi-Pass technology to survive stomach acid. Reduces bloating and supports gut health.",
+      "uses": "Bloating relief, gut health, digestive support, immune function, reduce abdominal discomfort",
+      "benefits": [
+        "Reduces bloating and abdominal discomfort",
+        "Supports healthy digestive system",
+        "Promotes nutrient absorption",
+        "Enhances immune function",
+        "Supports healthy metabolic response"
+      ],
+      "keyIngredients": ["Lactobacillus Acidophilus", "Bifidobacterium Lactis", "Lactobacillus Plantarum", "Lactobacillus Paracasei", "Fructooligosaccharide (FOS)", "Marine Polysaccharide Complex"],
+      "howToUse": "Take 2 capsules once daily - 1 during the day and 1 in the evening. Do not exceed 2 capsules per day.",
+      "warnings": "Keep out of reach of children. Do not use if safety seal is damaged. Store in cool, dry place.",
+      "details": {
+        "amount": "60 capsules",
+        "servings": "30 servings",
+        "origin": "USA",
+        "cfu": "40 Billion",
+        "technology": "MAKTREK Bi-Pass"
+      },
+      "freeFrom": ["Gluten-free", "Lactose-free", "Allergen-free", "Hormone-free", "All natural", "Corn-free"],
+      "reviews": 8
+    },
+    {
+      "id": "berberine",
+      "name": "Berberine+ HCL 97%",
+      "slug": "berberine",
+      "price": 45.00,
+      "originalPrice": 59.00,
+      "description": "Clinical-grade berberine supplement for metabolic control, weight loss, and reducing abdominal inflammation. 2x absorption formula.",
+      "uses": "Metabolic health, weight management, blood sugar control, inflammation reduction, appetite control",
+      "benefits": [
+        "Reduces abdominal bloating and inflammation",
+        "Controls cravings and appetite",
+        "Activates metabolism",
+        "Supports fat burning",
+        "Provides stable energy throughout the day",
+        "Helps balance blood sugar levels"
+      ],
+      "keyIngredients": ["Berberine HCL 97%"],
+      "howToUse": "Take 2 capsules daily.",
+      "warnings": "Consult physician if pregnant/nursing or with medical conditions.",
+      "details": {
+        "purity": "97% Berberine HCL",
+        "features": "2x absorption formula"
+      },
+      "guarantee": "90-day money-back guarantee",
+      "reviews": 897,
+      "rating": 4.9
+    },
+    {
+      "id": "multivitamin",
+      "name": "Multivitamínico Completo Diario",
+      "slug": "complete-multivitamin",
+      "price": 33.90,
+      "originalPrice": null,
+      "description": "Complete daily multivitamin formula supporting energy, immune function, and overall wellness. Designed for busy adults.",
+      "uses": "Daily nutrition, energy support, immune system, general wellness, physical and mental performance",
+      "benefits": [
+        "Increases energy levels",
+        "Supports immune system",
+        "Contributes to body balance",
+        "Supports general health and wellness",
+        "Supports physical and mental performance"
+      ],
+      "keyIngredients": ["Complete vitamin and mineral complex"],
+      "howToUse": "Take one capsule daily with food.",
+      "warnings": "Keep out of reach of children. Store in cool, dry place.",
+      "details": {
+        "servings": "30 servings",
+        "origin": "USA"
+      },
+      "reviews": 6
+    },
+    {
+      "id": "max-detox",
+      "name": "Max Detox - Natural Liver Cleanse & Full Body Detox",
+      "slug": "max-detox-acai-detox",
+      "price": 24.90,
+      "originalPrice": 33.90,
+      "description": "Natural cleansing formula with acai, chlorella, and psyllium to eliminate toxins, support liver function, and promote digestive health.",
+      "uses": "Liver detox, body cleanse, toxin elimination, digestive health, skin clarity",
+      "benefits": [
+        "Eliminates toxins and heavy metals",
+        "Supports liver function and detox pathways",
+        "Promotes digestive balance and gut health",
+        "Encourages clearer, more radiant skin",
+        "Reduces bloating"
+      ],
+      "keyIngredients": ["Chlorella", "Psyllium", "Acai Berry", "Aloe Ferox", "Black Walnut Hull"],
+      "howToUse": "Take 2 capsules daily - 1 during the day + 1 in the evening. Do not exceed 2 capsules per day.",
+      "warnings": "Not suitable for pregnant/nursing women or under 18. Contains tree nuts (Black Walnut Hull). Consult physician if medical condition.",
+      "details": {
+        "amount": "60 capsules",
+        "servings": "30 servings",
+        "origin": "USA"
+      },
+      "reviews": 9
+    },
+    {
+      "id": "nad-plus",
+      "name": "NAD+ Cellular Energy & Anti-Aging",
+      "slug": "nad",
+      "price": 39.90,
+      "originalPrice": 59.90,
+      "description": "Premium NAD+ supplement with Quercetin and Resveratrol for cellular energy, cognitive performance, and healthy aging support.",
+      "uses": "Cellular energy, anti-aging, cognitive function, metabolic health, antioxidant support",
+      "benefits": [
+        "Supports natural energy and metabolic health",
+        "Enhances focus and cognitive performance",
+        "Promotes cellular repair and longevity",
+        "Provides antioxidant protection",
+        "Supports cardiovascular health"
+      ],
+      "keyIngredients": ["NAD+ (500mg)", "Quercetin (250mg)", "Resveratrol (150mg)"],
+      "howToUse": "Take 2 capsules daily with 6 oz of water or as directed by healthcare professional.",
+      "warnings": "Not for use by pregnant/nursing women, children, or those with medical conditions without physician approval. Store in cool, dry place.",
+      "details": {
+        "amount": "60 capsules (30 servings)",
+        "servings": "30",
+        "origin": "USA",
+        "netWeight": "50g"
+      },
+      "reviews": 12
+    },
+    {
+      "id": "omega-3",
+      "name": "Omega-3 Fish Oil EPA 180mg + DHA 120mg",
+      "slug": "omega-3-epa-180mg-dha-120mg",
+      "price": 33.90,
+      "originalPrice": null,
+      "description": "High-quality fish oil supplement with 180mg EPA and 120mg DHA per softgel for heart, brain, and inflammatory response support.",
+      "uses": "Heart health, brain function, inflammatory response, cholesterol support, general wellness",
+      "benefits": [
+        "Supports cardiovascular health",
+        "Helps reduce inflammation",
+        "Improves brain function and focus",
+        "Supports healthy cholesterol levels",
+        "Contributes to overall wellness"
+      ],
+      "keyIngredients": ["Fish Oil (EPA 180mg + DHA 120mg per softgel)"],
+      "howToUse": "Take 1-2 softgels daily with food.",
+      "warnings": "Keep out of reach of children. Store in cool, dry place.",
+      "details": {
+        "amount": "100 softgels",
+        "servings": "50-100 servings",
+        "origin": "USA",
+        "perSoftgel": "EPA 180mg + DHA 120mg"
+      },
+      "reviews": 4
+    },
+    {
+      "id": "vitamin-d3",
+      "name": "Vitamin D3 2,000 IU",
+      "slug": "vitamin-d3-2-000-iu",
+      "price": 24.90,
+      "originalPrice": null,
+      "description": "Essential vitamin D3 supplement for bone health, mood support, and immune function. Especially important in winter months.",
+      "uses": "Bone health, mood support, immune function, muscle function, energy levels",
+      "benefits": [
+        "Supports bone and teeth growth and development",
+        "Plays essential role in muscle function",
+        "Boosts energy levels",
+        "Supports immune system",
+        "Helps with mood regulation"
+      ],
+      "keyIngredients": ["Vitamin D3 (as cholecalciferol)"],
+      "howToUse": "Take one softgel capsule daily or as directed by healthcare professional.",
+      "warnings": "Keep out of reach of children. Do not use if safety seal is damaged.",
+      "details": {
+        "amount": "100 softgels",
+        "dosage": "2,000 IU per softgel",
+        "origin": "USA"
+      },
+      "freeFrom": ["Gluten-free"],
+      "reviews": 2
+    },
+    {
+      "id": "whey-protein-vanilla",
+      "name": "Vanilla Whey Protein Isolate - 22g Protein",
+      "slug": "advanced-100-whey-protein-isolate-vanilla",
+      "price": 49.90,
+      "originalPrice": 59.90,
+      "description": "Premium 100% whey protein isolate with 22g protein per serving for muscle repair, growth, and recovery. Delicious vanilla flavor.",
+      "uses": "Muscle building, post-workout recovery, protein intake, body shaping",
+      "benefits": [
+        "High-quality protein for muscle repair",
+        "Supports muscle growth",
+        " Aids post-workout recovery",
+        "22g protein per serving",
+        "Low in carbohydrates"
+      ],
+      "keyIngredients": ["Whey Protein Isolate"],
+      "howToUse": "Mix one scoop with 8-10 oz of water or milk after workout or as directed.",
+      "warnings": "Keep out of reach of children.",
+      "details": {
+        "proteinPerServing": "22g",
+        "flavor": "Vanilla",
+        "origin": "USA"
+      },
+      "reviews": 3
+    },
+    {
+      "id": "whey-protein-chocolate",
+      "name": "Chocolate Whey Isolate Protein Powder",
+      "slug": "advanced-100-whey-protein-isolate-chocolate",
+      "price": 47.90,
+      "originalPrice": 59.90,
+      "description": "Premium chocolate-flavored whey protein isolate for lean muscle building and post-workout recovery.",
+      "uses": "Lean muscle building, post-workout recovery, body toning, protein supplementation",
+      "benefits": [
+        "Supports muscle development",
+        "Helps tone and define body",
+        "Aids post-workout recovery",
+        "High-quality protein",
+        "Great taste"
+      ],
+      "keyIngredients": ["Whey Protein Isolate"],
+      "howToUse": "Mix one scoop with water or milk after workout.",
+      "warnings": "Keep out of reach of children.",
+      "details": {
+        "proteinPerServing": "22g",
+        "flavor": "Chocolate",
+        "origin": "USA"
+      },
+      "reviews": 4
+    },
+    {
+      "id": "gut-boost-pro",
+      "name": "Gut Boost Pro - Daily Digestive Support & Bloating Relief",
+      "slug": "digestive-enzyme-pro-blend",
+      "price": 24.90,
+      "originalPrice": 33.90,
+      "description": "Advanced digestive enzyme formula for bloating relief, digestive support, and gut health. Specially formulated for women.",
+      "uses": "Digestive support, bloating relief, gut health, digestive comfort",
+      "benefits": [
+        "Reduces bloating and digestive discomfort",
+        "Supports digestive system",
+        "Promotes gut health",
+        "Helps with nutrient absorption"
+      ],
+      "keyIngredients": ["Digestive Enzyme Complex"],
+      "howToUse": "Take one capsule daily with meals.",
+      "warnings": "Keep out of reach of children. Store in cool, dry place.",
+      "details": {
+        "servings": "30 servings",
+        "origin": "USA"
+      },
+      "reviews": 4
+    },
+    {
+      "id": "beauty-boost",
+      "name": "BEAUTY BOOST - Hair, Skin & Nails",
+      "slug": "hair-skin-and-nails-essentials-1",
+      "price": 33.90,
+      "originalPrice": null,
+      "description": "Complete beauty supplement for hair, skin, and nails. Provides essential nutrients for radiance from within.",
+      "uses": "Hair health, skin radiance, nail strength, beauty from within",
+      "benefits": [
+        "Strengthens hair and reduces hair loss",
+        "Improves skin appearance",
+        "Supports stronger nails",
+        "Promotes natural glow"
+      ],
+      "keyIngredients": ["Beauty nutrient complex"],
+      "howToUse": "Take one capsule daily.",
+      "warnings": "Keep out of reach of children.",
+      "details": {
+        "servings": "30 servings",
+        "origin": "USA"
+      },
+      "reviews": 2
+    },
+    {
+      "id": "maca-plus",
+      "name": "Maca Plus - Triple Maca Root Complex 1500mg",
+      "slug": "maca-plus",
+      "price": 24.90,
+      "originalPrice": null,
+      "description": "Triple maca root complex with red, black, and yellow maca for energy, fertility support, and athletic performance.",
+      "uses": "Energy boost, fertility support, athletic performance, hormonal balance",
+      "benefits": [
+        "Boosts energy levels",
+        "Supports athletic performance",
+        "May improve fertility issues",
+        "Helps with sexual dysfunction"
+      ],
+      "keyIngredients": ["Red Maca", "Black Maca", "Yellow Maca"],
+      "howToUse": "Take one capsule daily.",
+      "warnings": "Consult physician if pregnant/nursing or with medical conditions.",
+      "details": {
+        "amount": "60 capsules",
+        "dosage": "1500mg",
+        "servings": "60 servings",
+        "origin": "USA"
+      },
+      "reviews": 6
+    },
+    {
+      "id": "colon-gentle-cleanse",
+      "name": "Colon Gentle Cleanse - Fiber & Enzyme Digestive Support",
+      "slug": "colon-gentle-cleanse",
+      "price": 33.90,
+      "originalPrice": null,
+      "description": "Gentle colon cleanse supplement with fiber and enzymes to support digestive health and regular bowel movements.",
+      "uses": "Colon cleanse, digestive health, regular bowel movements, gut cleaning",
+      "benefits": [
+        "Supports digestive health",
+        "Promotes regular bowel movements",
+        "Gentle formula",
+        "Supports gut health"
+      ],
+      "keyIngredients": ["Fiber Blend", "Digestive Enzymes"],
+      "howToUse": "Take 2 capsules daily.",
+      "warnings": "Keep out of reach of children.",
+      "details": {
+        "servings": "30 servings",
+        "origin": "USA"
+      },
+      "reviews": 4
+    },
+    {
+      "id": "diet-drops-ultra",
+      "name": "Diet Drops Ultra",
+      "slug": "diet-drops-ultra-1-oz",
+      "price": 24.90,
+      "originalPrice": null,
+      "description": "Weight loss support drops for metabolism boost and appetite control.",
+      "uses": "Weight loss support, metabolism boost, appetite control",
+      "benefits": [
+        "Supports weight loss",
+        "Boosts metabolism",
+        "Helps control appetite"
+      ],
+      "keyIngredients": ["Weight loss extract blend"],
+      "howToUse": "Take drops as directed.",
+      "warnings": "Not for pregnant/nursing women. Consult physician.",
+      "details": {
+        "amount": "1 oz",
+        "origin": "USA"
+      },
+      "reviews": 2
+    },
+    {
+      "id": "energy-oral-strips",
+      "name": "Energy Oral Strips - Green Tea Caffeine, L-Theanine & B12",
+      "slug": "energy-strips-1",
+      "price": 29.90,
+      "originalPrice": 33.90,
+      "description": "Fast-dissolving energy oral strips with green tea caffeine, L-Theanine, and B12 for instant energy and focus.",
+      "uses": "Energy boost, mental focus, physical endurance, pre-workout energy",
+      "benefits": [
+        "Provides instant energy",
+        "Improves focus",
+        "Enhances physical endurance",
+        "Convenient on-the-go format"
+      ],
+      "keyIngredients": ["Green Tea Caffeine", "L-Theanine", "Vitamin B12"],
+      "howToUse": "Place strip on tongue before exercising or when energy boost is needed.",
+      "warnings": "Keep out of reach of children.",
+      "details": {
+        "servings": "20 strips",
+        "origin": "USA"
+      },
+      "reviews": 4
+    },
+    {
+      "id": "sleep-oral-strips",
+      "name": "Sleep Oral Strips with Melatonin, Valerian Root & Chamomile",
+      "slug": "sleep-strips-1",
+      "price": 29.90,
+      "originalPrice": 33.90,
+      "description": "Relaxing sleep oral strips with melatonin, valerian root, and chamomile for restful sleep.",
+      "uses": "Sleep support, relaxation, restful sleep, bedtime relaxation",
+      "benefits": [
+        "Supports restful sleep",
+        "Promotes relaxation",
+        "Natural sleep aid",
+        "Convenient strip format"
+      ],
+      "keyIngredients": ["Melatonin", "Valerian Root", "Chamomile"],
+      "howToUse": "Place strip on tongue before bedtime.",
+      "warnings": "May cause drowsiness. Do not drive after use.",
+      "details": {
+        "servings": "20 strips",
+        "origin": "USA"
+      },
+      "reviews": 4
+    },
+    {
+      "id": "creatine",
+      "name": "Creatine Monohydrate",
+      "slug": "creatine-monohydrate",
+      "price": 33.90,
+      "originalPrice": 39.90,
+      "description": "Premium creatine monohydrate for strength, muscle growth, and athletic performance.",
+      "uses": "Strength building, muscle growth, athletic performance, gym performance",
+      "benefits": [
+        "Increases strength and endurance",
+        "Improves gym performance",
+        "Supports muscle growth",
+        "Aids recovery"
+      ],
+      "keyIngredients": ["Creatine Monohydrate"],
+      "howToUse": "Take as directed, typically 5g daily.",
+      "warnings": "Consult physician before use if you have medical conditions.",
+      "details": {
+        "servings": "30 servings",
+        "origin": "USA"
+      },
+      "reviews": 5
+    },
+    {
+      "id": "collagen-creamer-vanilla",
+      "name": "Vanilla Collagen Peptides Creamer Grass-Fed",
+      "slug": "grass-fed-collagen-creamer-vanilla",
+      "price": 39.90,
+      "originalPrice": null,
+      "description": "Grass-fed collagen creamer in vanilla flavor. Perfect addition to coffee, smoothies, or recipes.",
+      "uses": "Skin health, joint support, coffee additive, protein supplement",
+      "benefits": [
+        "Supports skin health",
+        "Joint support",
+        "Great vanilla flavor",
+        "Easy to use in drinks"
+      ],
+      "keyIngredients": ["Grass-Fed Collagen Peptides"],
+      "howToUse": "Mix one scoop in coffee, smoothies, or recipes.",
+      "warnings": "Keep out of reach of children.",
+      "details": {
+        "flavor": "Vanilla",
+        "origin": "USA"
+      },
+      "reviews": 2
+    },
+    {
+      "id": "collagen-peptides-chocolate",
+      "name": "Chocolate Collagen Peptides Grass-Fed",
+      "slug": "grass-fed-collagen-peptides-powder-chocolate",
+      "price": 39.90,
+      "originalPrice": null,
+      "description": "Grass-fed collagen peptides powder in delicious chocolate flavor for skin, hair, nails, and joints.",
+      "uses": "Skin elasticity, joint support, hair and nail health, protein intake",
+      "benefits": [
+        "Maintains skin elasticity",
+        "Supports joints",
+        "Promotes healthier hair and nails",
+        "Great chocolate taste"
+      ],
+      "keyIngredients": ["Grass-Fed Collagen Peptides"],
+      "howToUse": "Mix one scoop with water or beverage.",
+      "warnings": "Keep out of reach of children.",
+      "details": {
+        "flavor": "Chocolate",
+        "origin": "USA"
+      },
+      "reviews": 2
+    },
+    {
+      "id": "brain-focus",
+      "name": "Brain & Focus Formula - Nootropic Supplement",
+      "slug": "brain-focus-formula",
+      "price": 24.90,
+      "originalPrice": null,
+      "description": "Nootropic supplement with DMAE, Bacopa, and amino acids for cognitive function, focus, and mental clarity.",
+      "uses": "Cognitive function, mental focus, memory support, brain health, concentration",
+      "benefits": [
+        "Enhances cognitive function",
+        "Improves focus and concentration",
+        "Supports memory",
+        "Promotes mental clarity"
+      ],
+      "keyIngredients": ["DMAE Bitartrate", "L-Glutamine", "L-Tyrosine", "GABA", "Bacopa"],
+      "howToUse": "Take one capsule daily.",
+      "warnings": "Keep out of reach of children.",
+      "details": {
+        "servings": "30 servings",
+        "origin": "USA"
+      },
+      "reviews": 3
+    },
+    {
+      "id": "bone-heart-support",
+      "name": "Bone & Heart Support (D3 + K2)",
+      "slug": "bone-heart-support",
+      "price": 24.90,
+      "originalPrice": null,
+      "description": "Essential D3 and K2 formula for bone health and cardiovascular support.",
+      "uses": "Bone health, heart health, calcium absorption, cardiovascular wellness",
+      "benefits": [
+        "Supports bone formation and maintenance",
+        "Aids calcium and phosphorus absorption",
+        "Supports heart health",
+        "Promotes cardiovascular wellness"
+      ],
+      "keyIngredients": ["Vitamin D3", "Vitamin K2"],
+      "howToUse": "Take one capsule daily with food.",
+      "warnings": "Consult physician if on blood thinners.",
+      "details": {
+        "servings": "30 servings",
+        "origin": "USA"
+      },
+      "reviews": 5
+    },
+    {
+      "id": "magnesium-glycinate",
+      "name": "Magnesio Glicinato - Sleep, Relaxation & Nervous System",
+      "slug": "magnesium-glycinate",
+      "price": 33.90,
+      "originalPrice": null,
+      "description": "Magnesium glycinate supplement for sleep quality, stress relief, and muscle relaxation.",
+      "uses": "Sleep support, stress relief, muscle relaxation, nervous system support",
+      "benefits": [
+        "Improves sleep quality",
+        "Reduces stress and anxiety",
+        "Relaxes muscles and body",
+        "Supports nervous system"
+      ],
+      "keyIngredients": ["Magnesium Glycinate"],
+      "howToUse": "Take one capsule before bedtime.",
+      "warnings": "Keep out of reach of children.",
+      "details": {
+        "servings": "30 servings",
+        "origin": "USA"
+      },
+      "reviews": 0
+    }
+  ],
+  "categories": {
+    "weight_loss": ["mct-fat-burner", "berberine", "diet-drops-ultra", "bloat-away-probiotic", "max-detox", "maca-plus"],
+    "anti_aging": ["nad-plus", "collagen-peptides", "collagen-creamer-vanilla", "collagen-peptides-chocolate", "beauty-boost"],
+    "energy": ["nad-plus", "vitamin-d3", "multivitamin", "energy-oral-strips", "maca-plus", "coq10"],
+    "digestive_health": ["bloat-away-probiotic", "gut-boost-pro", "max-detox", "colon-gentle-cleanse", "magnesium-glycinate"],
+    "heart_health": ["omega-3", "bone-heart-support", "nad-plus"],
+    "brain_health": ["brain-focus", "omega-3", "nad-plus"],
+    "beauty": ["beauty-boost", "collagen-peptides", "collagen-creamer-vanilla", "collagen-peptides-chocolate"],
+    "general_wellness": ["multivitamin", "vitamin-d3", "omega-3", "probiotic-40-billion"]
+  }
+}
